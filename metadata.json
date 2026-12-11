@@ -1,0 +1,6 @@
+{
+  "name": "GoalEdge",
+  "description": "Daily football match analysis, high-confidence betting tips, and a custom slip builder powered by live fixture data and AI insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
